@@ -1,0 +1,25 @@
+# Unity generated folders //respaldo 4
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Bb]uild/
+[Bb]uilds/
+[Mm]emoryCaptures/
+UserSettings/
+
+# IDE generated files
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.user
+*.suo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Crash reports
+sysinfo.txt
